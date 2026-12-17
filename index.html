@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cambridge B1 Preliminary Reading Guided Lesson – Sample Test, T1Pr4Str1rev2020, T2Pr4Str1, T3Pr4Str1, T4, T5 &amp; T6</title>
+  <title>Cambridge B1 Preliminary Reading Guided Lesson – ST, T1, T2, T3, T4, T5 &amp; T6</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -91,29 +91,29 @@
             <div class="flex items-center gap-2">
               <h1 class="text-sm sm:text-base font-bold text-slate-900 leading-tight">B1 Preliminary Reading Lesson</h1>
               <span id="active-test-badge" class="hidden xl:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
-                Sample Test
+                ST
               </span>
             </div>
             <p class="hidden sm:block text-[11px] text-slate-500 leading-tight">Target: B1 (A2–A2+ Vocab) · 6 Parts • 32 Questions</p>
           </div>
         </div>
 
-        <!-- Top-Level Exam Switcher: Sample Test | T1Pr4Str1rev2020 | T2Pr4Str1 | T3Pr4Str1 | T4 | T5 | T6 -->
+        <!-- Top-Level Exam Switcher: ST (Sample Test) | T1 (T1Pr4Str1rev2020) | T2 (T2Pr4Str1) | T3 (T3Pr4Str1) | T4 | T5 | T6 -->
         <div class="inline-flex items-center rounded-xl bg-slate-100 p-1 border border-slate-200 order-3 md:order-2 w-full md:w-auto justify-center overflow-x-auto">
-          <button id="test-btn-1" onclick="switchTest(1)" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 bg-white text-brand-700 shadow-sm whitespace-nowrap">
-            <span>📘 Sample Test</span>
+          <button id="test-btn-1" onclick="switchTest(1)" title="Sample Test" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 bg-white text-brand-700 shadow-sm whitespace-nowrap">
+            <span>📘 ST</span>
             <span id="test-score-pill-1" class="px-1.5 py-0.2 rounded bg-brand-100 text-brand-800 text-[10px]">0/32</span>
           </button>
-          <button id="test-btn-2" onclick="switchTest(2)" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 whitespace-nowrap">
-            <span>📗 T1Pr4Str1rev2020</span>
+          <button id="test-btn-2" onclick="switchTest(2)" title="T1Pr4Str1rev2020" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 whitespace-nowrap">
+            <span>📗 T1</span>
             <span id="test-score-pill-2" class="px-1.5 py-0.2 rounded bg-slate-200/70 text-slate-600 text-[10px]">0/32</span>
           </button>
-          <button id="test-btn-3" onclick="switchTest(3)" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 whitespace-nowrap">
-            <span>📙 T2Pr4Str1</span>
+          <button id="test-btn-3" onclick="switchTest(3)" title="T2Pr4Str1" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 whitespace-nowrap">
+            <span>📙 T2</span>
             <span id="test-score-pill-3" class="px-1.5 py-0.2 rounded bg-slate-200/70 text-slate-600 text-[10px]">0/32</span>
           </button>
-          <button id="test-btn-4" onclick="switchTest(4)" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 whitespace-nowrap">
-            <span>📕 T3Pr4Str1</span>
+          <button id="test-btn-4" onclick="switchTest(4)" title="T3Pr4Str1" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 whitespace-nowrap">
+            <span>📕 T3</span>
             <span id="test-score-pill-4" class="px-1.5 py-0.2 rounded bg-slate-200/70 text-slate-600 text-[10px]">0/32</span>
           </button>
           <button id="test-btn-5" onclick="switchTest(5)" class="flex-1 md:flex-none px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 text-slate-600 hover:text-slate-900 whitespace-nowrap">
@@ -458,8 +458,8 @@
 
     const B1_TESTS_DATA = {
       1: {
-        name: "Sample Test",
-        shortBadge: "B1 Preliminary • Sample Test",
+        name: "ST",
+        shortBadge: "B1 Preliminary • ST",
         tabLabels: {
           1: "Part 1: Notices",
           2: "Part 2: Cycling",
@@ -1280,8 +1280,8 @@
       // EXAM 2: T1Pr4Str1rev2020 (Questions 1–32) [UNTOUCHED]
       // =======================================================================
       2: {
-        name: "T1Pr4Str1rev2020",
-        shortBadge: "B1 Preliminary • T1Pr4Str1rev2020",
+        name: "T1",
+        shortBadge: "B1 Preliminary • T1",
         tabLabels: {
           1: "Part 1: Notices",
           2: "Part 2: Art Courses",
@@ -2110,8 +2110,8 @@
       // EXAM 3: T2Pr4Str1 (Questions 1–32)
       // =======================================================================
       3: {
-        name: "T2Pr4Str1",
-        shortBadge: "B1 Preliminary • T2Pr4Str1",
+        name: "T2",
+        shortBadge: "B1 Preliminary • T2",
         tabLabels: {
           1: "Part 1: Notices",
           2: "Part 2: Film Studios",
@@ -2927,8 +2927,8 @@
       // EXAM 4: T3Pr4Str1 (Questions 1–32)
       // =======================================================================
       4: {
-        "name": "T3Pr4Str1",
-        "shortBadge": "B1 Preliminary • T3Pr4Str1",
+        "name": "T3",
+        "shortBadge": "B1 Preliminary • T3",
         "tabLabels": {
           "1": "Part 1: Notices",
           "2": "Part 2: Animated Films",
